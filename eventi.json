@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-07 18:24",
-  "totale": 32,
+  "aggiornato": "2026-12-15 00:28",
+  "totale": 31,
   "errori": [],
   "eventi": [
     {
@@ -328,21 +328,6 @@
       "fonte": "fisso"
     },
     {
-      "titolo": "AIPB | XXII Forum del Private Banking | 20 novembre | Milano | 10:00",
-      "org": "FundsPeople",
-      "data": "2026-11-12",
-      "tipo": "webinar",
-      "citta": "Online",
-      "gratuito": true,
-      "crediti": false,
-      "crediti_ore": 0,
-      "desc": "Evento FundsPeople Italia.",
-      "url": "https://fundspeople.com/it/evento/",
-      "fonte": "fundspeople.com/it",
-      "ricorrente": false,
-      "aggiornato": "2026-12-07"
-    },
-    {
       "titolo": "Moneyfarm e Allianz Global Investors | Investire con l'AI, una serata per esplorare le nuove opportu",
       "org": "FundsPeople",
       "data": "2026-11-17",
@@ -355,7 +340,7 @@
       "url": "https://fundspeople.com/it/evento/",
       "fonte": "fundspeople.com/it",
       "ricorrente": false,
-      "aggiornato": "2026-12-07"
+      "aggiornato": "2026-12-15"
     },
     {
       "titolo": "Parla con Pictet — novembre",
@@ -384,7 +369,7 @@
       "url": "https://fundspeople.com/it/evento/",
       "fonte": "fundspeople.com/it",
       "ricorrente": false,
-      "aggiornato": "2026-12-07"
+      "aggiornato": "2026-12-15"
     },
     {
       "titolo": "BlackRock Outlook 2027 — Webinar",
@@ -427,7 +412,7 @@
       "url": "https://acepi.it/it/node/48822",
       "fonte": "acepi.it",
       "ricorrente": false,
-      "aggiornato": "2026-12-07"
+      "aggiornato": "2026-12-15"
     },
     {
       "titolo": "Consultique Webinar — Come ottenere la certificazione CFP",
