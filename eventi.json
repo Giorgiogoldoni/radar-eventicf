@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-15 00:28",
+  "aggiornato": "2026-12-21 14:11",
   "totale": 31,
   "errori": [],
   "eventi": [
@@ -328,21 +328,6 @@
       "fonte": "fisso"
     },
     {
-      "titolo": "Moneyfarm e Allianz Global Investors | Investire con l'AI, una serata per esplorare le nuove opportu",
-      "org": "FundsPeople",
-      "data": "2026-11-17",
-      "tipo": "webinar",
-      "citta": "Online",
-      "gratuito": true,
-      "crediti": false,
-      "crediti_ore": 0,
-      "desc": "Evento FundsPeople Italia.",
-      "url": "https://fundspeople.com/it/evento/",
-      "fonte": "fundspeople.com/it",
-      "ricorrente": false,
-      "aggiornato": "2026-12-15"
-    },
-    {
       "titolo": "Parla con Pictet — novembre",
       "org": "Pictet",
       "data": "2026-11-18",
@@ -355,21 +340,6 @@
       "desc": "Appuntamento digitale mensile: outlook fine anno.",
       "url": "https://am.pictet.com/it/it/advisors/events",
       "fonte": "fisso"
-    },
-    {
-      "titolo": "Social Impact Agenda per l’Italia e Mefop | Dove va la nostra pensione? Fondi pensione, investimenti",
-      "org": "FundsPeople",
-      "data": "2026-11-20",
-      "tipo": "webinar",
-      "citta": "Online",
-      "gratuito": true,
-      "crediti": false,
-      "crediti_ore": 0,
-      "desc": "Evento FundsPeople Italia.",
-      "url": "https://fundspeople.com/it/evento/",
-      "fonte": "fundspeople.com/it",
-      "ricorrente": false,
-      "aggiornato": "2026-12-15"
     },
     {
       "titolo": "BlackRock Outlook 2027 — Webinar",
@@ -412,7 +382,7 @@
       "url": "https://acepi.it/it/node/48822",
       "fonte": "acepi.it",
       "ricorrente": false,
-      "aggiornato": "2026-12-15"
+      "aggiornato": "2026-12-21"
     },
     {
       "titolo": "Consultique Webinar — Come ottenere la certificazione CFP",
@@ -441,6 +411,36 @@
       "desc": "Evento di fine anno: outlook 2027 e asset allocation.",
       "url": "https://am.pictet.com/it/it/advisors/events",
       "fonte": "fisso"
+    },
+    {
+      "titolo": "Salone del Risparmio | \"Generazioni di valore e nuove intelligenze\" | Milano | 6-8 aprile 2027",
+      "org": "FundsPeople",
+      "data": "2026-12-17",
+      "tipo": "webinar",
+      "citta": "Online",
+      "gratuito": true,
+      "crediti": false,
+      "crediti_ore": 0,
+      "desc": "Evento FundsPeople Italia.",
+      "url": "https://fundspeople.com/it/evento/",
+      "fonte": "fundspeople.com/it",
+      "ricorrente": false,
+      "aggiornato": "2026-12-21"
+    },
+    {
+      "titolo": "IPEM Wealth 2027 | Cannes | 2-4 febbraio 2027 | 18:30",
+      "org": "FundsPeople",
+      "data": "2026-12-18",
+      "tipo": "webinar",
+      "citta": "Online",
+      "gratuito": true,
+      "crediti": false,
+      "crediti_ore": 0,
+      "desc": "Evento FundsPeople Italia.",
+      "url": "https://fundspeople.com/it/evento/",
+      "fonte": "fundspeople.com/it",
+      "ricorrente": false,
+      "aggiornato": "2026-12-21"
     }
   ]
 }
