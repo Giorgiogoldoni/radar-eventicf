@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-21 14:11",
-  "totale": 31,
+  "aggiornato": "2026-12-28 15:31",
+  "totale": 30,
   "errori": [],
   "eventi": [
     {
@@ -370,21 +370,6 @@
       "fonte": "fisso"
     },
     {
-      "titolo": "Calendario Corso #8 *TASSI E DIVIDENDI PER I CERTIFICATES* ACEPI/EFPA/CFA/CFP® -",
-      "org": "ACEPI",
-      "data": "2026-11-27",
-      "tipo": "webinar",
-      "citta": "Online",
-      "gratuito": true,
-      "crediti": true,
-      "crediti_ore": 2,
-      "desc": "Formazione gratuita ACEPI con crediti EFPA/CFA.",
-      "url": "https://acepi.it/it/node/48822",
-      "fonte": "acepi.it",
-      "ricorrente": false,
-      "aggiornato": "2026-12-21"
-    },
-    {
       "titolo": "Consultique Webinar — Come ottenere la certificazione CFP",
       "org": "Consultique",
       "data": "2026-12-03",
@@ -425,7 +410,7 @@
       "url": "https://fundspeople.com/it/evento/",
       "fonte": "fundspeople.com/it",
       "ricorrente": false,
-      "aggiornato": "2026-12-21"
+      "aggiornato": "2026-12-28"
     },
     {
       "titolo": "IPEM Wealth 2027 | Cannes | 2-4 febbraio 2027 | 18:30",
@@ -440,7 +425,7 @@
       "url": "https://fundspeople.com/it/evento/",
       "fonte": "fundspeople.com/it",
       "ricorrente": false,
-      "aggiornato": "2026-12-21"
+      "aggiornato": "2026-12-28"
     }
   ]
 }
